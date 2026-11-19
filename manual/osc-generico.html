@@ -7,7 +7,7 @@
 <link rel="stylesheet" href="../assets/docs.css">
 </head>
 <body><div class="site-bar"><a class="site-brand" href="../index.html" aria-label="Control Remote Lx Pro, inicio"><span class="site-mark">LX</span><span>CONTROL REMOTE<strong>Lx Pro.</strong></span></a><nav aria-label="Navegación principal"><a href="../index.html">Inicio</a><a href="../manual/index.html">Manual</a><a href="../plugins/grandma3/index.html">Plugin grandMA3</a><a href="../privacidad.html">Privacidad</a></nav><a class="site-contact" href="mailto:controlremotelxpro@gmail.com">Contactar ↗</a></div>
-<header><a href="osc.html">← Volver a los perfiles OSC</a><h1>Manual OSC de OSC genérico</h1><p>Configuración de receptores OSC, asignaciones y mensajes personalizados.</p></header>
+<header><a href="osc.html">← Volver a los perfiles OSC</a><h1>Manual OSC de OSC genérico</h1><p>Configuración de receptores OSC, asignaciones y mensajes personalizados.</p><p>Revisión del 19 de noviembre de 2026. Las capturas nuevas y los cambios de teclas y Ajustes corresponden a iPhone/iPad. En Android utiliza Conexión y los controles que muestre tu versión.</p></header>
 <main>
 <nav aria-label="Contenido"><h2>Contenido</h2><ol><li><a href="#conexion">Preparar el receptor</a></li>
 <li><a href="#asignaciones">Asignar controles</a></li>
@@ -17,8 +17,8 @@
 <h2 id="conexion">Preparar el receptor</h2>
 <ol>
 <li>Activa un receptor OSC por UDP en el equipo de destino y anota su IP y su puerto.</li>
-<li>En <b>Conexión → Básico</b>, elige <b>OSC → OSC genérico</b> e introduce la IP del receptor.</li>
-<li>En <b>Avanzado</b>, fija <b>Puerto OSC del receptor</b> con el puerto que escucha ese equipo. El perfil propone 8000.</li>
+<li>En <b>Ajustes → Configuración simple</b>, elige <b>OSC → OSC genérico</b> e introduce la IP del receptor.</li>
+<li>En <b>Configuración avanzada</b>, fija <b>Puerto OSC del receptor</b> con el puerto que escucha ese equipo. El perfil propone 8000.</li>
 <li>Configura <b>Prefijo de direcciones</b> y <b>Escala de niveles</b> para que coincidan con las asignaciones del receptor.</li>
 </ol>
 <h2 id="asignaciones">Asignar controles</h2>
@@ -34,7 +34,7 @@
 <h2 id="prueba">Probar un mensaje personalizado</h2>
 <ol>
 <li>En el receptor crea una asignación de prueba para <code>/lx/channel/1/level</code>.</li>
-<li>En <b>Conexión → Avanzado → Mensaje OSC personalizado</b>, escribe esa dirección y añade un argumento decimal con el nivel de prueba.</li>
+<li>En <b>Ajustes → Configuración avanzada → Mensaje OSC personalizado</b>, escribe esa dirección y añade un argumento decimal con el nivel de prueba.</li>
 <li>Envía el mensaje y comprueba en el receptor la dirección, el tipo y el valor que llegaron. El editor permite introducir enteros, decimales, texto y booleanos en el orden que espera el receptor.</li>
 </ol>
 <p>Si el receptor no actúa, revisa la IP, el puerto UDP, el prefijo, la dirección completa y la escala. Comprueba la ejecución en el equipo de destino.</p>

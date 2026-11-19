@@ -7,7 +7,7 @@
 <link rel="stylesheet" href="../assets/docs.css">
 </head>
 <body><div class="site-bar"><a class="site-brand" href="../index.html" aria-label="Control Remote Lx Pro, inicio"><span class="site-mark">LX</span><span>CONTROL REMOTE<strong>Lx Pro.</strong></span></a><nav aria-label="Navegación principal"><a href="../index.html">Inicio</a><a href="../manual/index.html">Manual</a><a href="../plugins/grandma3/index.html">Plugin grandMA3</a><a href="../privacidad.html">Privacidad</a></nav><a class="site-contact" href="mailto:controlremotelxpro@gmail.com">Contactar ↗</a></div>
-<header><a href="osc.html">← Volver a los perfiles OSC</a><h1>Manual OSC de ETC Eos</h1><p>Conexión UDP, lectura de parámetros, Patch, submasters, cues y Direct Selects.</p></header>
+<header><a href="osc.html">← Volver a los perfiles OSC</a><h1>Manual OSC de ETC Eos</h1><p>Conexión UDP, lectura de parámetros, Patch, submasters, cues y Direct Selects.</p><p>Revisión del 19 de noviembre de 2026. Las capturas nuevas y los cambios de teclas y Ajustes corresponden a iPhone/iPad. En Android utiliza Conexión y los controles que muestre tu versión.</p></header>
 <main>
 <nav aria-label="Contenido"><h2>Contenido</h2><ol><li><a href="#conexion">Configurar Eos y Pro L</a></li>
 <li><a href="#lectura">Elegir el transporte de lectura</a></li>
@@ -22,14 +22,15 @@
 <li>En Eos abre <b>Setup → System → Show Control → OSC</b> y habilita OSC RX y OSC TX. En la interfaz de red activa UDP Strings &amp; OSC.</li>
 <li>Configura <b>OSC UDP RX Port</b> para recibir de Pro L. Como ejemplo, usa 8000.</li>
 <li>En Eos configura <b>OSC UDP TX IP Address</b> con la IP del móvil y <b>OSC UDP TX Port</b> con su puerto de recepción. El ejemplo utiliza 8001.</li>
-<li>En Pro L abre <b>Conexión → Básico</b>, selecciona <b>OSC → ETC Eos</b>, introduce la IP de Eos y fija <b>Puerto de recepción en la app</b> en 8001 para este ejemplo.</li>
-<li>En <b>Avanzado → Puerto OSC del receptor</b>, indica el puerto de entrada de Eos, 8000 en el ejemplo.</li>
+<li>En Pro L abre <b>Ajustes → Configuración simple</b>, selecciona <b>OSC → ETC Eos</b>, introduce la IP de Eos y fija <b>Puerto de recepción en la app</b> en 8001 para este ejemplo.</li>
+<li>En <b>Configuración avanzada → Puerto OSC del receptor</b>, indica el puerto de entrada de Eos, 8000 en el ejemplo.</li>
 </ol>
 <figure><img loading="lazy" src="06-conexion.png" alt="Ajustes de conexión del perfil ETC Eos"><figcaption>Perfil ETC Eos con una IP de demostración. Utiliza la IP real de tu consola.</figcaption></figure>
 <h2 id="lectura">Elegir el transporte de lectura</h2>
-<p>En <b>Conexión → Avanzado → Lectura de parámetros</b>, selecciona <b>Automática</b> para usar UDP con respaldo TCP, <b>Solo UDP</b> o <b>Solo TCP</b>. Para TCP ajusta el puerto y el formato de trama a la configuración de Eos. El ejemplo para TCP estándar es 3032 con el formato seleccionado en la mesa. Si habilitas Third Party OSC en Eos y utilizas 3037, selecciona <b>OSC 1.1 · SLIP</b>.</p>
+<p>En <b>Ajustes → Configuración avanzada → Lectura de parámetros</b>, selecciona <b>Automática</b> para usar UDP con respaldo TCP, <b>Solo UDP</b> o <b>Solo TCP</b>. Para TCP ajusta el puerto y el formato de trama a la configuración de Eos. El ejemplo para TCP estándar es 3032 con el formato seleccionado en la mesa. Si habilitas Third Party OSC en Eos y utilizas 3037, selecciona <b>OSC 1.1 · SLIP</b>.</p>
 <p>Comprueba la recepción de órdenes con un canal conocido. Consulta el mismo canal en Fixtures y abre CUE para comprobar la lectura y el retorno por separado.</p>
-<h2 id="canal">Canal y grupos</h2><p>Utiliza el teclado del perfil Eos para preparar la selección y el nivel y confirma la orden con Enter. Los grupos rápidos aplican los tiempos mediante Sneak. Grand Master actúa sobre el maestro global de Eos. Clear All libera valores manuales y los playbacks pueden seguir dando salida.</p>
+<figure><img loading="lazy" src="17-eos-teclado.png" alt="Teclado Eos actualizado"><figcaption>Teclado Eos actual, con Shift, Update y teclas de objetos.</figcaption></figure>
+<p>La fila de modos incluye <b>Live, Blind, Rem Dim, Highlight, Shift y Update</b>. Pulsa <b>Shift</b> y después la tecla a la que quieras aplicar el modificador. La selección Shift se consume con esa pulsación. Las teclas de objetos incluyen Group, Sub, Cue, Time, Record, Clear All y Sneak. Comprueba en la mesa el resultado de cada orden.</p><h2 id="canal">Canal y grupos</h2><p>Utiliza el teclado del perfil Eos para preparar la selección y el nivel y confirma la orden con Enter. Los grupos rápidos aplican los tiempos mediante Sneak. Grand Master actúa sobre el maestro global de Eos. Clear All libera valores manuales y los playbacks pueden seguir dando salida.</p>
 <h2 id="fixtures">Fixtures y Patch</h2><p>En Fixtures activa <b>Seguir teclado</b> para usar el canal seleccionado, o pulsa <b>Elegir canal</b> e introduce el número. Usa <b>Leer</b> o <b>Actualizar</b> para consultar sus parámetros antes de ajustarlos. Si faltan datos, revisa el retorno OSC y la lectura UDP o TCP. En Patch, pulsa <b>Actualizar patch</b> para consultar los datos de la mesa y comprueba canal, parte y dirección antes de confirmar una edición en Eos.</p><figure>
 <img loading="lazy" src="05-parametros-fixture.png" alt="Fixtures de Eos. Los parámetros y valores proceden de la respuesta de la mesa.">
 <figcaption>Fixtures de Eos. Los parámetros y valores proceden de la respuesta de la mesa.</figcaption>
