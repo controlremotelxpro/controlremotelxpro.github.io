@@ -2,7 +2,7 @@
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GDTF, Patch y búsqueda rápida · Control Remote Lx Pro</title>
 <link rel="stylesheet" href="../assets/docs.css"></head><body><div class="site-bar"><a class="site-brand" href="../index.html" aria-label="Control Remote Lx Pro, inicio"><span class="site-mark">LX</span><span>CONTROL REMOTE<strong>Lx Pro.</strong></span></a><nav aria-label="Navegación principal"><a href="../index.html">Inicio</a><a href="../manual/index.html">Manual</a><a href="../plugins/grandma3/index.html">Plugin grandMA3</a><a href="../privacidad.html">Privacidad</a></nav><a class="site-contact" href="mailto:controlremotelxpro@gmail.com">Contactar ↗</a></div>
-<header><a href="index.html">← Elegir protocolo</a><h1>GDTF, Patch y búsqueda rápida</h1><p>Actualizado el 10 de noviembre de 2026 con la importación local, GDTF Share y la creación desde un modo GDTF.</p><p>Revisión del 19 de noviembre de 2026. Las capturas nuevas y los cambios de teclas y Ajustes corresponden a iPhone/iPad. En Android utiliza Conexión y los controles que muestre tu versión.</p></header>
+<header><a href="index.html">← Elegir protocolo</a><h1>GDTF, Patch y búsqueda rápida</h1><p>Importa un archivo local, descarga una personalidad de GDTF Share o utiliza un modo como plantilla.</p><p>Revisión del 24 de noviembre de 2026. Las capturas muestran la app con datos de demostración.</p></header>
 <main><p>Para usar una personalidad GDTF, primero incorpórala a <b>Mi biblioteca LX</b>, después elige su modo en <b>Buscar y añadir aparato</b> y guarda la dirección y el canal en el Patch.</p>
 <nav id="indice" aria-label="Índice de GDTF"><h2>Contenido</h2><ol><li><a href="#disponibilidad">Qué recorrido puedes utilizar</a></li>
 <li><a href="#importar-local">Importar un archivo GDTF local</a></li>
@@ -13,14 +13,14 @@
 <li><a href="#revisar-parametros">Revisar los controles después de importar</a></li>
 <li><a href="#problemas">Resolver problemas de importación o búsqueda</a></li></ol></nav><section id="disponibilidad">
 <h2>Qué recorrido puedes utilizar</h2>
-<table><thead><tr><th>Recorrido</th><th>Disponibilidad en el código actual</th></tr></thead><tbody>
+<table><thead><tr><th>Recorrido</th><th>Plataformas</th></tr></thead><tbody>
 <tr><td>Importar GDTF o fixture local</td><td>iPhone/iPad y Android</td></tr>
-<tr><td>Consultar GDTF Share por marca y modelo</td><td>iPhone/iPad</td></tr>
-<tr><td>Crear desde GDTF y elegir un modo como plantilla</td><td>iPhone/iPad</td></tr>
+<tr><td>Consultar GDTF Share por marca y modelo</td><td>iPhone/iPad y Android</td></tr>
+<tr><td>Crear desde GDTF y elegir un modo como plantilla</td><td>iPhone/iPad y Android</td></tr>
 <tr><td>Buscar modelos, desplegar modos y usar favoritos</td><td>iPhone/iPad y Android</td></tr>
-<tr><td>Conversión GDTF de rangos con nombre y atributos de recorte reconocidos</td><td>iPhone/iPad</td></tr>
+<tr><td>Conversión GDTF de rangos con nombre y atributos de recorte reconocidos</td><td>iPhone/iPad y Android</td></tr>
 </tbody></table>
-<p>La versión instalada debe incluir los botones que se describen. En Android puedes descargar el archivo GDTF mediante tu navegador y seleccionarlo desde la importación local.</p>
+<p>Si ya tienes el archivo en el dispositivo, empieza por la importación local. Para buscar una personalidad desde la app, abre GDTF Share.</p>
 <p>Este recorrido utiliza el Patch local de Art-Net, sACN y OSC genérico. Con ETC Eos, el Patch consulta la mesa. El perfil grandMA3 utiliza los Fixture IDs y el show de la consola para sus controles.</p>
 <p><a href="#indice">Volver al índice de GDTF</a></p>
 </section>
@@ -102,7 +102,7 @@
 <section id="revisar-parametros">
 <h2>Revisar los controles después de importar</h2>
 <p>Abre Fixtures y selecciona el aparato patchado. Comprueba intensidad y los controles disponibles en el modo. El importador conserva offsets, resolución y los datos que reconoce del archivo. Los atributos con correspondencia admitida se presentan como controles específicos; otros pueden aparecer como canales DMX.</p>
-<p>En la versión actual de iPhone/iPad, los rangos con nombres definidos de forma inequívoca en el GDTF pueden aparecer como opciones de selección. Revisa esas etiquetas con el manual del aparato. Los parámetros de recorte compatibles, incluidos los atributos de cuchillas y giro reconocidos, pueden alimentar los controles de recorte. La disponibilidad depende de cómo esté descrito el modo.</p>
+<p>Los rangos con nombres definidos de forma inequívoca en el GDTF pueden aparecer como opciones de selección. Revisa esas etiquetas con el manual del aparato. Los parámetros de recorte compatibles, incluidos los atributos de cuchillas y giro reconocidos, pueden alimentar los controles de recorte. La disponibilidad depende de cómo esté descrito el modo.</p>
 <p>Las personalidades convertidas desde GDTF quedan guardadas para uso local. El botón Exportar se muestra para las personalidades que permiten esa operación en la biblioteca. Conserva el GDTF de origen para reutilizarlo en otro dispositivo.</p>
 <p><a href="#indice">Volver al índice de GDTF</a></p>
 </section>

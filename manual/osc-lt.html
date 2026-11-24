@@ -7,7 +7,7 @@
 <link rel="stylesheet" href="../assets/docs.css">
 </head>
 <body><div class="site-bar"><a class="site-brand" href="../index.html" aria-label="Control Remote Lx Pro, inicio"><span class="site-mark">LX</span><span>CONTROL REMOTE<strong>Lx Pro.</strong></span></a><nav aria-label="Navegación principal"><a href="../index.html">Inicio</a><a href="../manual/index.html">Manual</a><a href="../plugins/grandma3/index.html">Plugin grandMA3</a><a href="../privacidad.html">Privacidad</a></nav><a class="site-contact" href="mailto:controlremotelxpro@gmail.com">Contactar ↗</a></div>
-<header><a href="osc.html">← Volver a los perfiles OSC</a><h1>Manual OSC de LT Hydra II y Piccolo II</h1><p>Conexión System II, teclado, ruedas relativas, cues y submasters.</p><p>Revisión del 19 de noviembre de 2026. Las capturas nuevas y los cambios de teclas y Ajustes corresponden a iPhone/iPad. En Android utiliza Conexión y los controles que muestre tu versión.</p></header>
+<header><a href="osc.html">← Volver a los perfiles OSC</a><h1>Manual OSC de LT Hydra II y Piccolo II</h1><p>Conexión System II, teclado, ruedas relativas, cues y submasters.</p><p>Revisión del 24 de noviembre de 2026. Las capturas muestran la app con datos de demostración.</p></header>
 <main>
 <nav aria-label="Contenido"><h2>Contenido</h2><ol><li><a href="#conexion">Conectar Hydra II o Piccolo II</a></li>
 <li><a href="#teclado">Teclado y selección</a></li>
@@ -25,9 +25,10 @@
 <li>En Fixtures o CUE pulsa <b>Sincronizar</b> y comprueba el estado <b>Retorno LT activo</b>.</li>
 </ol>
 <p>Los puertos anteriores corresponden al ejemplo del perfil. Si tu mesa usa otros, empareja su entrada con el puerto de destino de Pro L y su salida con el puerto de recepción del móvil.</p>
+<h2 id="teclado">Teclado y selección</h2>
 <figure><img loading="lazy" src="18-lt-teclado.png" alt="Teclado LT actualizado"><figcaption>Teclado LT con navegación, funciones adicionales y reproducción.</figcaption></figure>
 <p>El teclado incluye flechas de navegación y las teclas <b>Modify, Wheel, Except, Invert, Call y Exit</b>. Pulsa <b>Más teclas LT</b> para acceder al resto de funciones. <b>Test</b> ejecuta la prueba de luz. En las versiones que ofrecen elección de modelo LT, selecciona el modelo que corresponde a la mesa.</p>
-<p>En Fixtures puedes introducir un número de <b>Fixture</b>. Las ruedas admiten desplazamiento relativo y pulsación de W1–W4. Para Hydra II, el panel puede mostrar controles relativos Pan/Tilt de trackball. Comprueba las etiquetas recibidas y la asignación de las ruedas en la mesa.</p><h2 id="teclado">Teclado y selección</h2>
+<p>En Fixtures puedes introducir un número de <b>Fixture</b>. Las ruedas admiten desplazamiento relativo y pulsación de W1–W4. Para Hydra II, el panel puede mostrar controles relativos Pan/Tilt de trackball. Comprueba las etiquetas recibidas y la asignación de las ruedas en la mesa.</p>
 <p>En Canal utiliza <b>Channel</b> o <b>Fixture</b> para seleccionar el objeto y confirma las órdenes con <b>OK</b>. Después de Channel, Fixture o @, el teclado muestra la ayuda de <b>.</b> para repetir la última selección o nivel correspondiente. <b>Siguiente</b> recorre la selección y <b>Test</b> ejecuta la prueba de luz de la mesa. También están disponibles Rel, Reset, Home, Seq, QList y Live.T.</p>
 <h2 id="fixtures">Fixtures y ruedas relativas</h2>
 <p>Abre Fixtures y pulsa Sincronizar. La vista muestra una rueda de <b>Nivel</b> y cuatro ruedas cuyos nombres proceden de LT. Desliza una rueda arriba o abajo o pulsa <b>−</b> y <b>+</b> para mover un paso. La función depende de la selección y de la asignación que tenga la mesa. El retorno comunica etiquetas y estados. El ajuste de las ruedas es relativo.</p>
@@ -35,6 +36,11 @@
 <h2 id="cue">CUE y faders A/B</h2>
 <p>En CUE consulta la etiqueta de reproducción B y utiliza Go, Pause o Back. Para ir a una cue concreta, introduce su número y pulsa <b>Go to Cue</b>. Los faders <b>A · control local</b> y <b>B · control local</b> envían durante el recorrido y al soltar, con la escala OSC 0–255. Comprueba el resultado en la mesa.</p>
 <h2 id="submasters">Submasters y grupos rápidos</h2>
+<h3>Guardar la escena del editor</h3>
+<ol><li>Prepara la escena en el editor de LT. En <b>Canal</b>, pulsa <b>Guardar escena en submaster</b>.</li>
+<li>Introduce el número del submaster disponible en tu modelo (1–24 o 1–48).</li>
+<li>Pulsa <b>Guardar escena</b>. Si Hydra pide confirmar porque el destino está ocupado, revisa el número en la mesa antes de aceptar. Para grabar una cue utiliza <b>Record</b>.</li></ol>
+<figure><img loading="lazy" src="19-lt-guardar.png" alt="Diálogo Guardar escena en submaster con el submaster 4 seleccionado"><figcaption>Ejemplo de LT. El destino es S4 y la escena se envía al pulsar Guardar escena.</figcaption></figure>
 <p>Los 20 faders corresponden a S1–S20 y sus pulsadores a E1–E20 según el modo Flash de LT. En <b>Estado de submasters</b> puedes consultar las etiquetas y los LEDs recibidos y usar Ejecutar o Seleccionar. Para grupos rápidos, configura entrada y salida a cero y controla los tiempos con Live.T en LT.</p>
 <h2 id="retorno">Retorno y recuperación</h2>
 <p>La app comprueba periódicamente el retorno y vuelve a solicitar SYNC si lo pierde. Observa los mensajes <b>Retorno LT activo</b>, <b>Recuperando retorno LT…</b> o <b>Sin retorno actual de LT · comprueba OSC y Wi-Fi</b>. Pulsa Sincronizar tras revisar la red y el envío de la mesa. La vista ofrece las etiquetas y los LEDs comunicados por LT. Para consultar listas completas de cues, tiempos y patch, utiliza la mesa.</p>

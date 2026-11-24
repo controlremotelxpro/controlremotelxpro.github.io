@@ -7,12 +7,13 @@
 <link rel="stylesheet" href="../assets/docs.css">
 </head>
 <body><div class="site-bar"><a class="site-brand" href="../index.html" aria-label="Control Remote Lx Pro, inicio"><span class="site-mark">LX</span><span>CONTROL REMOTE<strong>Lx Pro.</strong></span></a><nav aria-label="Navegación principal"><a href="../index.html">Inicio</a><a href="../manual/index.html">Manual</a><a href="../plugins/grandma3/index.html">Plugin grandMA3</a><a href="../privacidad.html">Privacidad</a></nav><a class="site-contact" href="mailto:controlremotelxpro@gmail.com">Contactar ↗</a></div>
-<header><a href="osc.html">← Volver a los perfiles OSC</a><h1>Manual OSC de ETC Eos</h1><p>Conexión UDP, lectura de parámetros, Patch, submasters, cues y Direct Selects.</p><p>Revisión del 19 de noviembre de 2026. Las capturas nuevas y los cambios de teclas y Ajustes corresponden a iPhone/iPad. En Android utiliza Conexión y los controles que muestre tu versión.</p></header>
+<header><a href="osc.html">← Volver a los perfiles OSC</a><h1>Manual OSC de ETC Eos</h1><p>Conexión UDP, lectura de parámetros, Patch, submasters, cues y Direct Selects.</p><p>Revisión del 24 de noviembre de 2026. Las capturas muestran la app con datos de demostración.</p></header>
 <main>
 <nav aria-label="Contenido"><h2>Contenido</h2><ol><li><a href="#conexion">Configurar Eos y Pro L</a></li>
 <li><a href="#lectura">Elegir el transporte de lectura</a></li>
 <li><a href="#canal">Canal y grupos</a></li>
 <li><a href="#fixtures">Fixtures y Patch</a></li>
+<li><a href="#patch-eos">Editar e intercambiar direcciones en Eos</a></li>
 <li><a href="#faders">Faders</a></li>
 <li><a href="#cue">CUE y Direct Selects</a></li>
 <li><a href="#problemas">Resolver problemas</a></li>
@@ -25,16 +26,24 @@
 <li>En Pro L abre <b>Ajustes → Configuración simple</b>, selecciona <b>OSC → ETC Eos</b>, introduce la IP de Eos y fija <b>Puerto de recepción en la app</b> en 8001 para este ejemplo.</li>
 <li>En <b>Configuración avanzada → Puerto OSC del receptor</b>, indica el puerto de entrada de Eos, 8000 en el ejemplo.</li>
 </ol>
-<figure><img loading="lazy" src="06-conexion.png" alt="Ajustes de conexión del perfil ETC Eos"><figcaption>Perfil ETC Eos con una IP de demostración. Utiliza la IP real de tu consola.</figcaption></figure>
+<figure><img loading="lazy" src="06-conexion.png" alt="Ajustes de conexión del perfil ETC Eos"><figcaption>En Ajustes, abre Configuración simple para introducir la IP de tu consola.</figcaption></figure>
 <h2 id="lectura">Elegir el transporte de lectura</h2>
 <p>En <b>Ajustes → Configuración avanzada → Lectura de parámetros</b>, selecciona <b>Automática</b> para usar UDP con respaldo TCP, <b>Solo UDP</b> o <b>Solo TCP</b>. Para TCP ajusta el puerto y el formato de trama a la configuración de Eos. El ejemplo para TCP estándar es 3032 con el formato seleccionado en la mesa. Si habilitas Third Party OSC en Eos y utilizas 3037, selecciona <b>OSC 1.1 · SLIP</b>.</p>
 <p>Comprueba la recepción de órdenes con un canal conocido. Consulta el mismo canal en Fixtures y abre CUE para comprobar la lectura y el retorno por separado.</p>
+<h2 id="canal">Canal y grupos</h2>
 <figure><img loading="lazy" src="17-eos-teclado.png" alt="Teclado Eos actualizado"><figcaption>Teclado Eos actual, con Shift, Update y teclas de objetos.</figcaption></figure>
-<p>La fila de modos incluye <b>Live, Blind, Rem Dim, Highlight, Shift y Update</b>. Pulsa <b>Shift</b> y después la tecla a la que quieras aplicar el modificador. La selección Shift se consume con esa pulsación. Las teclas de objetos incluyen Group, Sub, Cue, Time, Record, Clear All y Sneak. Comprueba en la mesa el resultado de cada orden.</p><h2 id="canal">Canal y grupos</h2><p>Utiliza el teclado del perfil Eos para preparar la selección y el nivel y confirma la orden con Enter. Los grupos rápidos aplican los tiempos mediante Sneak. Grand Master actúa sobre el maestro global de Eos. Clear All libera valores manuales y los playbacks pueden seguir dando salida.</p>
+<p>La fila de modos incluye <b>Live, Blind, Rem Dim, Highlight, Shift y Update</b>. Pulsa <b>Shift</b> y después la tecla a la que quieras aplicar el modificador. La selección Shift se consume con esa pulsación. Las teclas de objetos incluyen Group, Sub, Cue, Time, Record, Clear All y Sneak. Comprueba en la mesa el resultado de cada orden.</p><p>Utiliza el teclado del perfil Eos para preparar la selección y el nivel y confirma la orden con Enter. Los grupos rápidos aplican los tiempos mediante Sneak. Grand Master actúa sobre el maestro global de Eos. Clear All libera valores manuales y los playbacks pueden seguir dando salida.</p>
 <h2 id="fixtures">Fixtures y Patch</h2><p>En Fixtures activa <b>Seguir teclado</b> para usar el canal seleccionado, o pulsa <b>Elegir canal</b> e introduce el número. Usa <b>Leer</b> o <b>Actualizar</b> para consultar sus parámetros antes de ajustarlos. Si faltan datos, revisa el retorno OSC y la lectura UDP o TCP. En Patch, pulsa <b>Actualizar patch</b> para consultar los datos de la mesa y comprueba canal, parte y dirección antes de confirmar una edición en Eos.</p><figure>
 <img loading="lazy" src="05-parametros-fixture.png" alt="Fixtures de Eos. Los parámetros y valores proceden de la respuesta de la mesa.">
 <figcaption>Fixtures de Eos. Los parámetros y valores proceden de la respuesta de la mesa.</figcaption>
 </figure>
+<h2 id="patch-eos">Editar e intercambiar direcciones en Eos</h2>
+<ol><li>Abre <b>Patch → Actualizar patch</b>. Busca por canal, etiqueta, fabricante o modelo. <b>ABC</b> y <b>123</b> alternan el teclado de búsqueda.</li>
+<li>Pulsa <b>Editar</b> en la parte del canal que quieras cambiar. Introduce el universo del patch de Eos y la dirección DMX de inicio. Pulsa <b>Guardar en Eos</b> o, si el aparato aún carece de dirección, <b>Asignar en Eos</b>.</li>
+<li>Si aparece <b>Direcciones ocupadas</b>, revisa los canales y rangos afectados. <b>Cancelar</b> te permite corregir el destino. <b>Sustituir y guardar</b> reasigna las direcciones ocupadas al canal editado. Cuando la app ofrece <b>Intercambiar</b>, revisa las dos direcciones antes de elegir esa opción.</li></ol>
+<h3>Intercambiar dos canales desde el editor en iPhone o iPad</h3>
+<p>En <b>Editar</b>, pulsa <b>Swap</b>, introduce el otro canal y pulsa <b>Revisar Swap</b>. Ambos deben tener una sola parte y una dirección asignada. Comprueba el origen y el destino de cada canal y pulsa <b>Swap en Eos</b> para ejecutar el intercambio. En Android, la opción <b>Intercambiar</b> aparece en el aviso de direcciones ocupadas cuando el intercambio es compatible.</p>
+<figure><img loading="lazy" src="20-eos-swap.png" alt="Confirmación Swap en Eos con los destinos de los canales 1 y 2"><figcaption>Ejemplo de lectura de la vista previa. CH 1 pasa de 1/1 a 1/13 y CH 2 hace el recorrido inverso.</figcaption></figure>
 <h2 id="faders">Faders</h2><p>Las tiras controlan los submasters 1–20. Comprueba el número y la etiqueta antes de mover un fader. Mantén y suelta el pulsador para una acción momentánea según el comportamiento del submaster.</p>
 <h2 id="cue">CUE y Direct Selects</h2>
 <p>En CUE introduce el número de lista y carga sus cues. Pulsa Actualizar tras cambiar la lista en la mesa. Toca una fila para elegir el destino y comprueba su número antes de ejecutar el salto. Pulsa <b>Go to Cue</b> para ejecutar el salto. <b>Go</b> avanza en la lista abierta. <b>Back</b> detiene el fundido en curso o retrocede si ha terminado. <b>Out</b> envía Go to Cue Out.</p>
